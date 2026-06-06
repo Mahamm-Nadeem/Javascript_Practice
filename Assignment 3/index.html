@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3 - Forms & Input Fields</title>
+</head>
+<body>
+
+    <h1>Task 1: Create an input field and display entered text live below it.</h1>
+    <input type="text" id="textInput" placeholder="Enter some text...">
+    <p id="displayText"></p>
+
+
+    <h1>Task 2: Create a password checker</h1>
+    <form onsubmit="return false;">
+        <input type="text" id="task2-password" placeholder="Enter your password">
+        <button type="button" onclick="checkPassword()">Check Password</button>
+    </form>
+
+
+    <h1>Task 3: Create a login form and validate empty fields.</h1>
+    <form id="loginFormTask3" onsubmit="return validateLogin('t3-username', 't3-password')">
+        <label>Username:</label>
+        <input type="text" id="t3-username" name="username"><br><br>
+        <label>Password:</label>
+        <input type="password" id="t3-password" name="password"><br><br>
+        <button type="submit">Login</button>
+    </form>
+
+
+    <h1>Task 4: Create a Show/Hide Password feature using checkbox.</h1>
+    <form id="loginFormTask4" onsubmit="return validateLogin('t4-username', 't4-password')">
+        <label>Username:</label>
+        <input type="text" id="t4-username" name="username"><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="t4-password" name="password">
+        <br><br>
+        <input type="checkbox" id="t4-showPassword" onclick="togglePassword('t4-password')"> Show Password
+        <br><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+
+    <h1>Task 5: Create a form reset button that clears all fields</h1>
+    <form id="loginFormTask5" onsubmit="return validateLogin('t5-username', 't5-password')">
+        <label>Username:</label>
+        <input type="text" id="t5-username" name="username"><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="t5-password" name="password">
+        <br><br>
+        <input type="checkbox" id="t5-showPassword" onclick="togglePassword('t5-password')"> Show Password
+        <br><br>
+
+        <button type="submit">Login</button>
+        <button type="button" onclick="resetForm('t5-username', 't5-password')">Reset</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

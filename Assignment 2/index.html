@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task #01</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h3>Task 1: Create an image that changes when button is clicked.</h3> <br> <br>
+    <img id="moonImage" class="moon-size" src="images/moon.jpg" alt="Moon Phase">
+    <button onclick="swapImage()">Change Image</button><br> <br> <br> <br>
+
+
+
+
+
+    <h3>Task 2: Increase image size when mouse moves over image.</h3>
+    <h3>Task 3: Return image to normal size when mouse leaves image.</h3> 
+    <img src="images/moon.jpg" alt="" id="image" class="moon-size" onmouseover="increasesize()" onmouseout="decresesize()"> <br> <br> <br> <br>
+
+
+
+
+
+    <h3>Task 4: Create 3 thumbnail images and display clicked image in large preview.</h3>
+    <h2>Image Gallery</h2>
+    <div class="preview-container">
+        <img id="main-preview" src="images/scenery.jpg" alt="Large Preview">
+    </div>
+
+    <div class="thumbnail-container">
+        <img class="thumbnail active" src="images/scenery.jpg" alt="Landscape 1" onclick="changeImage(this, 'images/scenery.jpg')">
+        <img class="thumbnail" src="images/scenery 2.jpg" alt="Landscape 2" onclick="changeImage(this, 'images/scenery 2.jpg')">
+        <img class="thumbnail" src="images/scenery 3.jpg" alt="Landscape 3" onclick="changeImage(this, 'images/scenery 3.jpg')">
+    </div>
+
+
+    <h1>Task 5: Create an image slider with Next and Previous buttons.</h1>
+    <h2>My Image Slider</h2>
+
+    <div class="slider-container">
+        <img id="slider-image" class="thumbnail" src="images/scenery.jpg" alt="Slider">
+
+        <br>
+
+        <button class="btn" onclick="prevImage()">Previous</button>
+        <button class="btn" onclick="nextImage()">Next</button>
+    </div>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

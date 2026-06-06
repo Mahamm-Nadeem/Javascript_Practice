@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 5 — Mini DOM Project</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="controls">
+        <button class="btn-theme" id="themeToggle">Toggle Dark Mode</button>
+    </div>
+
+    <div class="container">
+        <form id="studentForm">
+            <h2>Student Details</h2>
+            <div>
+                <label for="studentName">Name:</label>
+                <input type="text" id="studentName" class="validate-me">
+            </div>
+            <div>
+                <label for="studentClass">Class:</label>
+                <input type="text" id="studentClass" class="validate-me">
+            </div>
+            <div>
+                <label for="studentCity">City:</label>
+                <input type="text" id="studentCity" class="validate-me">
+            </div>
+            <div>
+                <label for="studentImg">Image URL:</label>
+                <input type="text" id="studentImg" class="validate-me" placeholder="https://picsum.photos/200">
+            </div>
+            
+            <button type="submit" class="btn-submit">Generate Card</button>
+            <button type="reset" class="btn-reset" id="resetBtn">Reset</button>
+        </form>
+
+        <div class="profile-card" id="studentCard">
+            <img id="cardImage" src="" alt="Student Profile Picture">
+            <h3 id="cardName"></h3>
+            <p id="cardClass"></p>
+            <p id="cardCity"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
